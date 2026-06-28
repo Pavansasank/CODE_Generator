@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Code Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h1>AI Code Generator</h1>
+
+    <textarea
+        id="prompt"
+        placeholder="Example: Create a Python calculator"
+        rows="6">
+    </textarea>
+
+    <br><br>
+
+    <button onclick="generateCode()">
+        Generate Code
+    </button>
+    <button onclick="explainCode()">
+        Explain Code
+    </button>
+
+    <h3>Generated Code</h3>
+
+    <pre id="output"></pre>
+
+    <h3>Explanation</h3>
+
+    <div id="explanation"></div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
